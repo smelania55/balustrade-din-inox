@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balustrade-din-inox.netlify.app/sitemap.xml

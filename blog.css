@@ -1,0 +1,76 @@
+body.blog { background: #0a0a0f; color: var(--c-white); }
+body.blog .navbar {
+  background: rgba(10, 10, 20, 0.94);
+  backdrop-filter: blur(18px);
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.blog-main { padding-top: 8rem; padding-bottom: 5rem; min-height: 70vh; }
+.blog-head .section-label { color: var(--c-orange-light); }
+.blog-head .divider { background: linear-gradient(90deg, var(--c-orange), var(--c-amber)); }
+.blog-head h1 {
+  font-family: var(--f-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+}
+.post-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-top: 2.5rem; }
+@media (max-width: 980px) { .post-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .post-grid { grid-template-columns: 1fr; } }
+.post-card {
+  background: #12121c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+.post-card:hover { transform: translateY(-4px); border-color: rgba(251, 146, 60, 0.5); }
+.post-card-img {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a1a2e, #2a2a40);
+}
+.post-card-img img { height: 100%; transition: transform 0.5s ease; }
+.post-card:hover .post-card-img img { transform: scale(1.05); }
+.post-card-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
+.post-card-date { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; }
+.post-card h2 { font-family: var(--f-display); font-size: 1.7rem; line-height: 1.1; letter-spacing: 0.02em; margin: 0.5rem 0 0.7rem; }
+.post-card p { font-size: 0.95rem; opacity: 0.78; flex: 1; }
+.read-more { margin-top: 1.1rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--c-orange-light); }
+.pagination { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 3rem; }
+.pagination a, .pagination span {
+  min-width: 2.6rem; padding: 0.6rem 0.9rem; text-align: center; font-size: 0.9rem; font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; transition: var(--transition);
+}
+.pagination a:hover { border-color: var(--c-orange-light); color: var(--c-orange-light); }
+.pagination .current { background: linear-gradient(135deg, var(--c-orange), var(--c-amber)); border-color: transparent; color: #fff; }
+.blog-empty { margin-top: 2.5rem; opacity: 0.8; }
+.post { max-width: 780px; margin: 0 auto; }
+.breadcrumbs { font-size: 0.82rem; opacity: 0.7; margin-bottom: 1.2rem; }
+.breadcrumbs a:hover { color: var(--c-orange-light); }
+.post h1 { font-family: var(--f-display); font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.05; letter-spacing: 0.02em; }
+.post-meta { opacity: 0.65; font-size: 0.9rem; margin: 1rem 0 1.8rem; }
+.post-hero { border-radius: 10px; aspect-ratio: 16 / 9; margin-bottom: 2rem; }
+.post-content { font-size: 1.08rem; line-height: 1.8; }
+.post-content h2 { font-family: var(--f-display); font-size: 2.1rem; letter-spacing: 0.03em; line-height: 1.1; margin: 2.4rem 0 0.8rem; color: #fff; }
+.post-content h3 { font-size: 1.25rem; margin: 1.8rem 0 0.6rem; color: var(--c-orange-light); }
+.post-content p, .post-content ul, .post-content ol { margin-bottom: 1.2rem; opacity: 0.92; }
+.post-content ul, .post-content ol { padding-left: 1.4rem; }
+.post-content li { margin-bottom: 0.4rem; }
+.post-content a { color: var(--c-orange-light); text-decoration: underline; }
+.post-content figure { margin: 1.8rem 0; }
+.post-content img { border-radius: 8px; }
+.post-content blockquote { border-left: 3px solid var(--c-orange); padding: 0.4rem 0 0.4rem 1.2rem; margin: 1.5rem 0; opacity: 0.85; }
+.post-cta {
+  margin: 3rem 0 1rem; padding: 2rem; text-align: center; border-radius: 10px;
+  background: linear-gradient(135deg, rgba(234, 88, 12, 0.18), rgba(245, 158, 11, 0.1));
+  border: 1px solid rgba(251, 146, 60, 0.35);
+}
+.post-cta h2 { font-family: var(--f-display); font-size: 2rem; letter-spacing: 0.03em; margin-bottom: 0.5rem; }
+.post-cta p { opacity: 0.85; margin-bottom: 1.2rem; }
+.post-cta .btn-primary, .post-cta .btn-outline { margin: 0.3rem; }
+.related { margin-top: 4rem; }
+.related > h2 { font-family: var(--f-display); font-size: 2.2rem; letter-spacing: 0.03em; }
